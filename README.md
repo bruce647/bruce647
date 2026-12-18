@@ -6,26 +6,28 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Guanxing_Lan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guanxing-lan/)
 [![GitHub](https://img.shields.io/badge/GitHub-bruce647-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bruce647)
 
-Founding Engineer at **[Fortrip AI](https://fortrip.ai)** — building AI travel agent platforms with multi-agent orchestration. Previously co-founded **EIO AI** (AI display glasses), shipped **#1 on Product Hunt** at **[Currents AI](https://currents.one)** serving 400+ enterprise clients. I build systems that scale: resumable AI streaming, modular architecture, CI/CD that keeps teams fast.
+Founding Engineer at **[Fortrip AI](https://fortrip.ai)**, building an AI travel agent platform on multi-agent orchestration. Previously co-founded **EIO AI** (AI display glasses) and shipped multiple **#1 Product Hunt** launches at **[Currents AI](https://currents.one)**, serving 400+ enterprise clients.
+
+I build systems that scale: resumable AI streaming, modular architecture, and CI/CD that keeps teams fast.
 
 ---
 
 ### Experience
 
-**Founding Engineer** · [Fortrip AI](https://fortrip.ai) · `2025.03 – Present`
-First engineer hire. Multi-agent travel platform, 70% loading time reduction. Helped close seed round.
+**Founding Engineer** · [Fortrip AI](https://fortrip.ai) · `2025.03 – Present`<br>
+First engineering hire. Built the multi-agent travel platform and cut loading time by 70%. Helped close the seed round.
 
-**Co-founder** · EIO AI · `2025.01 – 2026.01`
-AI display glasses R&D. Multi-agent system on Android 9 via Google A2A + Kotlin. 200+ dev community.
+**Co-founder** · EIO AI · `2025.01 – 2026.01`<br>
+AI display glasses R&D. Multi-agent system on Android 9 with Google A2A and Kotlin. Grew a 200+ developer community.
 
-**Product Engineer** · [Currents AI](https://currents.one) · `2024.11 – 2025.03`
-Social intelligence engine, 400+ enterprise clients. Multiple Product Hunt #1 launches.
+**Product Engineer** · [Currents AI](https://currents.one) · `2024.11 – 2025.03`<br>
+Social intelligence engine serving 400+ enterprise clients. Multiple #1 Product Hunt launches.
 
-**Tech Lead** · Easy Trip · `2023.09 – 2024.11`
-Led 5-person team. OTA platform with 10+ global suppliers, 2M+ hotel records.
+**Tech Lead** · Easy Trip · `2023.09 – 2024.11`<br>
+Led a 5-person team building an OTA platform with 10+ global suppliers and 2M+ hotel records.
 
-**Software Engineer** · Rarecircles · `2022.01 – 2023.09`
-End-to-end NFT platform and checkout flow.
+**Software Engineer** · Rarecircles · `2022.01 – 2023.09`<br>
+Built an end-to-end NFT platform and checkout flow.
 
 ---
 
@@ -45,17 +47,20 @@ End-to-end NFT platform and checkout flow.
 
 ### Projects
 
-[**Fortrip AI**](https://fortrip.ai) — Multi-agent orchestration with resumable streaming (Redis). Modular component system, partner integration time cut from 2 weeks to 3 days.
-
-[**Currents AI**](https://currents.one) — Reddit data pipeline + social search engine. Next.js + Tailwind + Framer Motion. Rebuilt auth, integrated Stripe payments.
-
-**Isek** — Multi-agent collaboration platform. Google A2A protocol for standardized agent communication. Kotlin Android SDK running Python agents on smart glasses with voice interaction.
+- [**Fortrip AI**](https://fortrip.ai) — Multi-agent orchestration with resumable streaming on Redis. A modular component system cut partner integration time from 2 weeks to 3 days.
+- [**Currents AI**](https://currents.one) — Reddit data pipeline and social search engine, built with Next.js, Tailwind and Framer Motion. Rebuilt auth and integrated Stripe payments.
+- **Isek** — Multi-agent collaboration platform using the Google A2A protocol for standardized agent communication, with a Kotlin Android SDK that runs Python agents on smart glasses with voice interaction.
 
 ---
 
+### GitHub Stats
+
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=bruce647&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruce647&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" alt="GitHub stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" alt="Top languages by commit" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+</p>
+<p>
+  <img height="180" alt="Productive time" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
 </p>
 
 <sub>Building AI agents that ship. Open to collaboration — reach out anytime.</sub>
